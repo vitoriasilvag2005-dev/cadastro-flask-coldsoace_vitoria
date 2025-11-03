@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Cadastro - Flask</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .tech-stack {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .tech-stack h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .tech-item {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+
+        .button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin: 10px 5px;
+        }
+
+        .button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .codespace-badge {
+            background: #1074e7;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Sistema de Cadastro Flask <span class="codespace-badge">Codespaces</span></h1>
+        
+        <p>Bem-vindo ao sistema de cadastro desenvolvido com Flask e GitHub Codespaces!</p>
+        
+        <div class="tech-stack">
+            <h3>🛠 Tecnologias Utilizadas</h3>
+            <span class="tech-item">Python</span>
+            <span class="tech-item">Flask</span>
+            <span class="tech-item">HTML/CSS</span>
+            <span class="tech-item">GitHub Codespaces</span>
+            <span class="tech-item">Git</span>
+        </div>
+
+        <div class="actions">
+            <a href="/cadastro" class="button">📝 Fazer Cadastro</a>
+            <a href="/usuarios" class="button">👥 Ver Usuários</a>
+            <a href="/sobre" class="button">ℹ️ Sobre o Projeto</a>
+        </div>
+
+        <div class="footer">
+            <p>📚 Desenvolvido como parte do exercício prático de GitHub Codespaces</p>
+            <p>✨ Desenvolvido diretamente na nuvem sem instalações locais!</p>
+        </div>
+    </div>
+</body>
+</html>
